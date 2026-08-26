@@ -10,13 +10,13 @@ add_filter( 'woocommerce_get_sections_cartrules', 'cartrules_ocic_add_settings_s
 add_filter( 'woocommerce_get_settings_cartrules', 'cartrules_ocic_settings_fields', 10, 2 );
 
 function cartrules_ocic_add_settings_section( $sections ) {
-	$sections[''] = __( 'One Category in Cart', 'cartrules-one-category-in-cart-for-woocommerce' );
+	$sections['ocic'] = __( 'One Category in Cart', 'cartrules-one-category-in-cart-for-woocommerce' );
 
 	return $sections;
 }
 
 function cartrules_ocic_settings_fields( $settings, $section_id ) {
-	if ( '' !== $section_id ) {
+	if ( 'ocic' !== $section_id ) {
 		return $settings;
 	}
 
